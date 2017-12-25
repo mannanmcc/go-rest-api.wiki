@@ -5,3 +5,5 @@ The package installs the Go distribution to /usr/local/go
 Then add **/usr/local/go/bin** to the PATH environment variable:
 
 **export PATH=$PATH:/usr/local/go/bin**
+
+### How to write GO code explained here:https://golang.org/doc/code.html

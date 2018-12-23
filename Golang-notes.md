@@ -1,0 +1,1 @@
+1. In Gorm, every property must be Capitalised, otherwise Gorm will ignore that field and 
